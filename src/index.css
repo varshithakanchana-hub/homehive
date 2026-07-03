@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bs-primary: #f59e0b;
+  --bs-primary-rgb: 245, 158, 11;
+  --bs-font-sans-serif: 'Inter', sans-serif;
+  --bs-body-font-family: 'Inter', sans-serif;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Service Card Hover Effect */
+.service-card {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08) !important;
+}
+
+/* Feature Card */
+.feature-card {
+  background: white;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #d97706;
+  border-color: #d97706;
+  color: white;
+}
+
+.btn-outline-primary {
+  color: #f59e0b;
+  border-color: #f59e0b;
+}
+
+.btn-outline-primary:hover {
+  background-color: #f59e0b;
+  border-color: #f59e0b;
+  color: white;
+}
+
+/* Utilities */
+.bg-primary {
+  background-color: #f59e0b !important;
+}
+
+.text-primary {
+  color: #f59e0b !important;
+}
+
+.bg-light-subtle {
+  background-color: #fdfdfd !important;
+}
+
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+/* Navbar specific */
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+}
